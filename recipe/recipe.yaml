@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-ydb
-  version: "2.6.1"
+  version: "2.6.2"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_ydb-${{ version }}.tar.gz
-  sha256: ee201c527a5f342e73c9cc9e29a4dfc4da087d1231df1c02ae6261e97441ffaa
+  sha256: 6b020c78a0846132235beccb96715fb87a1b5e513843cc250f4e5c50c1bdc4d1
 
 build:
   noarch: python
